@@ -1,0 +1,5 @@
+101,Jhon,BSIT,89
+102,Marian,BSTCM,92
+103,Pauline,BSIT,75
+104,Anne,BSEMT,85
+105,Martin,BSEMT,90
